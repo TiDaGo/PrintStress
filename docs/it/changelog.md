@@ -15,3 +15,4 @@ La prima versione pubblica.
 - Esempi e guida illustrata alle prove
 - Italiano, inglese, russo, serbo, tedesco
 - Verifica delle nuove versioni
+- Dopo un errore il programma mostra un rapporto da copiare e inviare

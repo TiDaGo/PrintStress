@@ -15,3 +15,4 @@ Prva javna verzija.
 - Primeri i ilustrovano uputstvo za oglede
 - Srpski, engleski, italijanski, nemački, ruski
 - Provera novih verzija
+- Posle greške program prikazuje izveštaj koji možete kopirati i poslati

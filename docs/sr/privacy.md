@@ -12,7 +12,9 @@ PrintStress računa na vašem računaru. Ne prikuplja lične podatke, ne traži 
 
 **Prijave.** „Prijavi problem” i „Deo se slomio” otvaraju obrazac na GitHub-u sa verzijom programa, a za problem i sa verzijom Windows-a. Dok ga ne pošaljete, ništa se ne prenosi. Ono što pošaljete je javno.
 
-**Šta se čuva.** U fascikli `%LocalAppData%\PrintStress` (kod verzije iz Microsoft Store-a u fascikli podataka aplikacije) nalaze se vaše plastike sa rezultatima ogleda, podešavanja i pomoćne datoteke prozora. Datoteka `.printstress` sadrži izvorni G-code i korišćene plastike: imajte to u vidu kada je šaljete drugima.
+**Šta se čuva.** U fascikli `%LocalAppData%\PrintStress` (kod verzije iz Microsoft Store-a u fascikli podataka aplikacije) nalaze se vaše plastike sa rezultatima ogleda, podešavanja, dnevnik grešaka i pomoćne datoteke prozora. Datoteka `.printstress` sadrži izvorni G-code i korišćene plastike: imajte to u vidu kada je šaljete drugima.
+
+**Greške programa.** Posle greške program upisuje izveštaj u `errors.log` u istoj fascikli: vreme, verzije programa i Windows-a i mesto u kodu gde je greška nastala. U njemu nema naziva ni sadržaja vaših datoteka. Stari zapisi se brišu kada datoteka dostigne 256 KB. Program ne šalje izveštaj: možete ga kopirati i priložiti prijavi.
 
 **Kako obrisati.** Obrišite tu fasciklu. Instalacioni program pita za nju pri uklanjanju; verzija iz Microsoft Store-a sama uklanja svoje podatke.
 

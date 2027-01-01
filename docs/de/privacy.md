@@ -12,7 +12,9 @@ PrintStress rechnet auf Ihrem Computer. Das Programm sammelt keine personenbezog
 
 **Meldungen.** „Problem melden“ und „Teil gebrochen“ öffnen ein Formular auf GitHub mit der Programmversion und bei Problemen auch der Windows-Version. Bevor Sie es absenden, wird nichts übertragen. Was Sie absenden, ist öffentlich.
 
-**Was gespeichert wird.** Im Ordner `%LocalAppData%\PrintStress` (bei der Version aus dem Microsoft Store im App-Datenordner) liegen Ihre Kunststoffe mit Versuchsergebnissen, die Einstellungen und Hilfsdateien des Fensters. Eine `.printstress`-Datei enthält den ursprünglichen G-Code und die verwendeten Kunststoffe: Denken Sie daran, wenn Sie sie weitergeben.
+**Was gespeichert wird.** Im Ordner `%LocalAppData%\PrintStress` (bei der Version aus dem Microsoft Store im App-Datenordner) liegen Ihre Kunststoffe mit Versuchsergebnissen, die Einstellungen, das Fehlerprotokoll und Hilfsdateien des Fensters. Eine `.printstress`-Datei enthält den ursprünglichen G-Code und die verwendeten Kunststoffe: Denken Sie daran, wenn Sie sie weitergeben.
+
+**Fehler im Programm.** Nach einem Fehler schreibt das Programm einen Bericht in die Datei `errors.log` im selben Ordner: Zeit, Versionen des Programms und von Windows sowie die Stelle im Code, an der der Fehler auftrat. Namen und Inhalte Ihrer Dateien stehen nicht darin. Alte Einträge werden entfernt, wenn die Datei 256 KB erreicht. Das Programm sendet den Bericht nicht: Sie können ihn kopieren und Ihrer Meldung beifügen.
 
 **Löschen.** Löschen Sie diesen Ordner. Das Installationsprogramm fragt beim Entfernen danach; die Version aus dem Microsoft Store entfernt ihre Daten selbst.
 

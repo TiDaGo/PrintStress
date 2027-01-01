@@ -15,3 +15,4 @@ The first public version.
 - Examples and an illustrated guide to testing
 - English, Russian, German, Italian, Serbian
 - Check for new versions
+- After a failure the program shows a report you can copy and send

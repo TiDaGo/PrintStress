@@ -15,3 +15,4 @@ Die erste öffentliche Version.
 - Beispiele und eine bebilderte Anleitung für Versuche
 - Deutsch, Englisch, Italienisch, Russisch, Serbisch
 - Suche nach neuen Versionen
+- Nach einem Fehler zeigt das Programm einen Bericht, den Sie kopieren und senden können

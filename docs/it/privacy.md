@@ -12,7 +12,9 @@ PrintStress calcola sul tuo computer. Non raccoglie dati personali, non richiede
 
 **Segnalazioni.** «Segnala un problema» e «Un pezzo si è rotto» aprono un modulo su GitHub con la versione del programma e, per i problemi, quella di Windows. Finché non lo invii, non parte nulla. Ciò che invii è pubblico.
 
-**Che cosa viene salvato.** Nella cartella `%LocalAppData%\PrintStress` (per la versione di Microsoft Store, nella cartella dati dell'app) ci sono le tue plastiche con i risultati delle prove, le impostazioni e i file di servizio della finestra. Un file `.printstress` contiene il G-code originale e le plastiche usate: tienine conto quando lo invii ad altri.
+**Che cosa viene salvato.** Nella cartella `%LocalAppData%\PrintStress` (per la versione di Microsoft Store, nella cartella dati dell'app) ci sono le tue plastiche con i risultati delle prove, le impostazioni, il registro degli errori e i file di servizio della finestra. Un file `.printstress` contiene il G-code originale e le plastiche usate: tienine conto quando lo invii ad altri.
+
+**Errori del programma.** Dopo un errore il programma scrive un rapporto in `errors.log` nella stessa cartella: l'ora, le versioni del programma e di Windows e il punto del codice in cui si è verificato l'errore. Non contiene nomi né contenuti dei tuoi file. Le voci vecchie vengono eliminate quando il file raggiunge 256 KB. Il programma non invia il rapporto: puoi copiarlo e allegarlo alla segnalazione.
 
 **Come eliminare i dati.** Elimina quella cartella. Il programma di installazione lo chiede durante la rimozione; la versione di Microsoft Store elimina i propri dati da sola.
 

@@ -22,6 +22,12 @@ body:
     id: slicer
     attributes: { label: Slicer and its version / Слайсер и его версия }
   - type: textarea
+    id: report
+    attributes:
+      label: Error report / Отчёт об ошибке
+      description: If the program showed one, press "Copy the report" there and paste it here / Если программа его показала, нажмите там «Скопировать отчёт» и вставьте сюда
+      render: text
+  - type: textarea
     id: files
     attributes:
       label: Files / Файлы
