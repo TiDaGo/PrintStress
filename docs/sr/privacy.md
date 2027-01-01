@@ -1,0 +1,23 @@
+# Privatnost
+
+[Na glavnu stranicu](../../README.sr.md)
+
+Datum: 1. januar 2027.
+
+PrintStress računa na vašem računaru. Ne prikuplja lične podatke, ne traži nalog, ne prikazuje reklame i ne vodi statistiku.
+
+**Vaše datoteke.** Program pristupa samo datotekama koje otvorite ili izaberete za čuvanje. Njihov sadržaj ostaje na vašem računaru; autor ga ne dobija.
+
+**Internet.** Posle pokretanja i na svakih 6 sati program pita GitHub za broj najnovije verzije. O vama i vašim datotekama ne šalje ništa, ali GitHub, kao i svaki sajt, vidi vašu IP adresu: [GitHub izjava o privatnosti](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). To se može isključiti u podešavanjima. Verzija iz Microsoft Store-a ne šalje taj upit. Ako nedostaje WebView2, instalacioni program ga preuzima od Microsoft-a, ali samo uz vašu saglasnost. Linkovi u programu otvaraju se u pregledaču samo kada kliknete na njih.
+
+**Prijave.** „Prijavi problem” i „Deo se slomio” otvaraju obrazac na GitHub-u sa verzijom programa, a za problem i sa verzijom Windows-a. Dok ga ne pošaljete, ništa se ne prenosi. Ono što pošaljete je javno.
+
+**Šta se čuva.** U fascikli `%LocalAppData%\PrintStress` (kod verzije iz Microsoft Store-a u fascikli podataka aplikacije) nalaze se vaše plastike sa rezultatima ogleda, podešavanja i pomoćne datoteke prozora. Datoteka `.printstress` sadrži izvorni G-code i korišćene plastike: imajte to u vidu kada je šaljete drugima.
+
+**Kako obrisati.** Obrišite tu fasciklu. Instalacioni program pita za nju pri uklanjanju; verzija iz Microsoft Store-a sama uklanja svoje podatke.
+
+**Microsoft komponente.** Prozor prikazuje Microsoft Edge WebView2, deo Windows-a. Njegove izveštaje o padovima i proveru adresa program isključuje. Ostalom dijagnostikom upravljaju podešavanja Windows-a: [Microsoft izjava o privatnosti](https://privacy.microsoft.com/privacystatement).
+
+**Izmene.** Ako program počne drugačije da postupa sa podacima, ova stranica će se promeniti pre izlaska te verzije.
+
+**Kontakt.** [GitHub Issues](https://github.com/TiDaGo/PrintStress/issues)

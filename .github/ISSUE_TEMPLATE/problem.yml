@@ -1,0 +1,28 @@
+name: Problem / Проблема
+description: Something does not work or is calculated wrongly / Что-то не работает или считается неверно
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Write in any language. This page is public. / Пишите на любом языке. Эту страницу видят все.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened / Что случилось
+      description: What you did, what you expected, what you got / Что вы делали, чего ждали, что получили
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: PrintStress version / Версия PrintStress }
+    validations: { required: true }
+  - type: input
+    id: windows
+    attributes: { label: Windows version / Версия Windows }
+  - type: input
+    id: slicer
+    attributes: { label: Slicer and its version / Слайсер и его версия }
+  - type: textarea
+    id: files
+    attributes:
+      label: Files / Файлы
+      description: A screenshot, the G-code or the .printstress file, packed in a ZIP / Снимок экрана, G-code или файл .printstress, упакованные в ZIP

@@ -1,0 +1,55 @@
+name: A part broke / Деталь сломалась
+description: The weight that really broke a printed part / Вес, при котором деталь сломалась на деле
+title: "Broken part: "
+labels: [broken-part]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! This is how the calculation gets checked. Results that match matter as much as those that do not. Write in any language. This page is public.
+        Спасибо! Так проверяется расчёт. Совпавшие результаты важны не меньше, чем несовпавшие. Пишите на любом языке. Эту страницу видят все.
+  - type: input
+    id: part
+    attributes:
+      label: Part / Деталь
+      description: "For example: the link from Examples, printed flat / Например: тяга из «Примеров», напечатана лёжа"
+    validations: { required: true }
+  - type: input
+    id: broke
+    attributes: { label: "Broke at, kg / Сломалась при, кг" }
+    validations: { required: true }
+  - type: input
+    id: forecast
+    attributes: { label: "Forecast of the program, kg / Прогноз программы, кг" }
+    validations: { required: true }
+  - type: dropdown
+    id: how
+    attributes:
+      label: What the break looks like / Как выглядит излом
+      options:
+        - The lines are torn / Порваны линии
+        - Lines came apart within a layer / Линии разошлись в слое
+        - Layers came apart / Разошлись слои
+        - Not clear / Непонятно
+    validations: { required: true }
+  - type: input
+    id: plastic
+    attributes: { label: "Plastic: type, brand / Пластик: вид, марка" }
+    validations: { required: true }
+  - type: input
+    id: nozzle
+    attributes: { label: "Nozzle temperature, °C; how dry the plastic was / Температура сопла, °C; насколько сухим был пластик" }
+  - type: textarea
+    id: load
+    attributes:
+      label: How it was loaded / Как нагружали
+      description: How the part was held, where the weight hung / Как держали деталь, где висел груз
+    validations: { required: true }
+  - type: textarea
+    id: files
+    attributes:
+      label: Files / Файлы
+      description: A photo of the break and the .printstress file, packed in a ZIP / Фото излома и файл .printstress, упакованный в ZIP
+  - type: input
+    id: version
+    attributes: { label: PrintStress version / Версия PrintStress }
