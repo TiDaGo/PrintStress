@@ -34,6 +34,10 @@ Da vidite kako sve radi, pritisnite **Primeri**: program će otvoriti gotov deo,
 
 Čvrstoća u programu potiče iz tehničkih listova; vaša može biti drugačija. Slomite uzorak, ispod proračuna pritisnite **Slomili ste takav deo? Zapišite rezultat** i unesite težinu. Kako bezbedno izvesti ogled, sa slikama pokazuje dugme **Uputstvo** u programu.
 
+**Kotur** u svojstvima dela navodi brend, liniju proizvoda i boju. Deo podataka dolazi iz slajsera: uporedite ih sa koturom.
+
+Posle zapisivanja dugme **Podeli rezultat** pravi arhivu sa izveštajem i fotografijama i otvara obrazac na GitHub-u. Provereni rezultati ulaze u zajednički spisak kada postoje bar tri uzorka od dvoje ljudi. Takve plastike su u spisku u grupi **Prema podacima korisnika**.
+
 ## Datoteke i tasteri
 
 - **Ctrl+S** čuva sklop u datoteku `.printstress` zajedno sa G-code-om.

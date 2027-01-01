@@ -9,6 +9,7 @@ Die erste öffentliche Version.
 - Festigkeit gedruckter Teile anhand des G-Codes: Bruchgewicht, Sicherheitsfaktor, Schwachstelle, Durchbiegung
 - Anycubic, Orca, Bambu, Prusa, Cura und geslicte 3MF-Dateien
 - PLA, PETG, ABS, ASA; Feuchte und Temperaturen; eigene Kunststoffe aus zerbrochenen Proben
+- Marke, Produktlinie und Farbe des Kunststoffs; Ergebnisse teilen und eine gemeinsame Liste von Nutzern gemessener Kunststoffe
 - Baugruppen mit Schrauben und Kleber, Gewichte, Suche nach Überschneidungen
 - Ein Teil kann auf einer schrägen Fläche stehen, zum Beispiel wenn es unter 45° gedruckt wurde
 - Baugruppen in `.printstress`-Dateien, Berichte als PDF

@@ -34,6 +34,10 @@ Per vedere come funziona tutto, premi **Esempi**: il programma apre un pezzo pro
 
 La resistenza nel programma viene dalle schede tecniche; la tua può essere diversa. Rompi un provino, premi **Hai rotto un pezzo così? Registra il risultato** sotto il calcolo e inserisci il peso. Il pulsante **Guida** nel programma mostra con immagini come fare la prova in sicurezza.
 
+**Bobina** nelle proprietà del pezzo indica marca, linea e colore. Una parte viene dallo slicer: confrontala con la bobina.
+
+Dopo la registrazione, **Condividi il risultato** crea un archivio con relazione e foto e apre un modulo su GitHub. I risultati verificati entrano nell'elenco comune quando ci sono almeno tre provini di due persone. Queste plastiche si trovano nell'elenco sotto **Misurate dagli utenti**.
+
 ## File e tasti
 
 - **Ctrl+S** salva l'assieme in un file `.printstress` insieme al G-code.

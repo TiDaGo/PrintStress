@@ -6,8 +6,19 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you! This is how the calculation gets checked. Results that match matter as much as those that do not. Write in any language. This page is public.
-        Спасибо! Так проверяется расчёт. Совпавшие результаты важны не меньше, чем несовпавшие. Пишите на любом языке. Эту страницу видят все.
+        Thank you! Results like this make the calculation better for everybody. Those that match matter as much as those that do not. Write in any language.
+        The easiest way is the button "Share the result" in PrintStress: it fills in this form and makes an archive to drag into "Archive".
+        **This page and the files are public.**
+
+        Спасибо! Такие результаты уточняют расчёт для всех. Совпавшие важны не меньше, чем несовпавшие. Пишите на любом языке.
+        Проще всего нажать в PrintStress «Поделиться результатом»: программа заполнит эту форму и сделает архив, который надо перетащить в поле «Архив».
+        **Эту страницу и файлы видят все.**
+  - type: textarea
+    id: files
+    attributes:
+      label: Archive / Архив
+      description: Drag the ZIP made by the program here. Without it, a photo of the break / Перетащите сюда ZIP, который сделала программа. Если его нет, фото излома
+    validations: { required: true }
   - type: input
     id: part
     attributes:
@@ -22,34 +33,32 @@ body:
     id: forecast
     attributes: { label: "Forecast of the program, kg / Прогноз программы, кг" }
     validations: { required: true }
-  - type: dropdown
+  - type: input
     id: how
     attributes:
       label: What the break looks like / Как выглядит излом
-      options:
-        - The lines are torn / Порваны линии
-        - Lines came apart within a layer / Линии разошлись в слое
-        - Layers came apart / Разошлись слои
-        - Not clear / Непонятно
+      description: The lines are torn, the lines came apart within a layer, the layers came apart / Порваны линии, линии разошлись в слое, разошлись слои
     validations: { required: true }
   - type: input
     id: plastic
-    attributes: { label: "Plastic: type, brand / Пластик: вид, марка" }
+    attributes: { label: "Plastic: type, brand, product line, colour / Пластик: тип, бренд, линейка, цвет" }
     validations: { required: true }
   - type: input
     id: nozzle
-    attributes: { label: "Nozzle temperature, °C; how dry the plastic was / Температура сопла, °C; насколько сухим был пластик" }
+    attributes: { label: "Nozzle temperature, °C; water in the plastic / Температура сопла, °C; влага в пластике" }
   - type: textarea
     id: load
     attributes:
       label: How it was loaded / Как нагружали
       description: How the part was held, where the weight hung / Как держали деталь, где висел груз
     validations: { required: true }
-  - type: textarea
-    id: files
-    attributes:
-      label: Files / Файлы
-      description: A photo of the break and the .printstress file, packed in a ZIP / Фото излома и файл .printstress, упакованный в ZIP
   - type: input
     id: version
     attributes: { label: PrintStress version / Версия PrintStress }
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Consent / Согласие
+      options:
+        - label: The results, the G-code and the photos are mine, and the author of PrintStress may use them and publish the measured strengths in the common list of plastics / Результаты, G-code и фото мои, автор PrintStress может их использовать и публиковать измеренную прочность в общем справочнике пластиков
+          required: true

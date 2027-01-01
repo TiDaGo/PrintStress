@@ -34,6 +34,10 @@ Um zu sehen, wie alles funktioniert, klicken Sie auf **Beispiele**: Das Programm
 
 Die Festigkeit im Programm stammt aus Datenblättern, Ihr Kunststoff kann abweichen. Zerbrechen Sie eine Probe, klicken Sie unter der Berechnung auf **So ein Teil zerbrochen? Ergebnis eintragen** und geben Sie das Gewicht ein. Wie der Versuch sicher gelingt, zeigt die Schaltfläche **Anleitung** im Programm mit Bildern.
 
+**Spule** in den Eigenschaften eines Teils nennt Marke, Produktlinie und Farbe. Ein Teil davon stammt aus dem Slicer: Vergleichen Sie es mit der Spule.
+
+Nach dem Eintragen erstellt **Ergebnis teilen** ein Archiv mit Bericht und Fotos und öffnet ein Formular auf GitHub. Geprüfte Ergebnisse kommen in die gemeinsame Liste, sobald mindestens drei Proben von zwei Personen vorliegen. Solche Kunststoffe stehen in der Liste unter **Von Nutzern gemessen**.
+
 ## Dateien und Tasten
 
 - **Strg+S** speichert die Baugruppe samt G-Code in einer `.printstress`-Datei.

@@ -34,6 +34,10 @@ To see how it all works, press **Examples**: the program opens a finished part, 
 
 The strength in the program comes from data sheets; yours may differ. Break a sample, press **Broke such a part? Record the result** under the calculation, and enter the weight. The **Guide** button in the program shows with pictures how to do the test safely.
 
+**Spool** in the properties of a part tells the brand, the product line and the colour. Some of it comes from the slicer: check it against the spool.
+
+After recording, **Share the result** makes an archive with a report and photos and opens a form on GitHub. Checked results go into the common list of plastics once there are at least three samples from two people. Such plastics appear in the list under **Measured by users**.
+
 ## Files and keys
 
 - **Ctrl+S** saves the assembly to a `.printstress` file, together with the G-code.
