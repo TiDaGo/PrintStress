@@ -18,6 +18,7 @@ Per vedere come funziona tutto, premi **Esempi**: il programma apre un pezzo pro
 - **Il peso a cui il pezzo si rompe** è sempre un intervallo: plastiche e stampe sono diverse tra loro.
 - **Il coefficiente di sicurezza** mostra quante volte il pezzo è più resistente del carico impostato. Prendi almeno 3.
 - **Il tipo di rottura** suggerisce che cosa cambiare. Gli strati si separano: ruota il pezzo in stampa. Le linee si strappano: aggiungi pareti o usa un'altra plastica.
+- **Si piega di lato**: il peso al quale un pezzo alto o sottile sotto compressione perde stabilità. Se accade prima della rottura, il risultato complessivo è dato da questo peso.
 - I colori sul pezzo mostrano il coefficiente di sicurezza; il rosso si rompe per primo.
 
 **più preciso ma più lento** rende la griglia più fine.
@@ -47,3 +48,5 @@ Dopo la registrazione, **Condividi il risultato** crea un archivio con relazione
 ## Che cosa non viene considerato
 
 Carichi di lunga durata, fatica, urti, luce solare e difetti di stampa. Viti, colla e i pesi stessi non vengono verificati.
+
+Per i pezzi alti sotto compressione non si considerano l'ingobbamento delle pareti sottili e l'altezza del peso stesso. I pezzi uniti vengono verificati uno per uno, perciò una colonna o una torre composta si piegherà di lato con un peso minore di quello indicato.

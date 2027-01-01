@@ -8,6 +8,7 @@ The first public version.
 
 - Strength of printed parts from G-code: breaking weight, safety factor, weak point, deflection
 - Anycubic, Orca, Bambu, Prusa, Cura and sliced 3MF
+- Buckling: the weight at which a tall part under compression bends aside
 - PLA, PETG, ABS, ASA; moisture and temperatures; your own plastics from broken samples
 - Brand, product line and colour of the plastic; sharing of results and a common list of plastics measured by users
 - Assemblies on screws and glue, weights, a search for overlaps

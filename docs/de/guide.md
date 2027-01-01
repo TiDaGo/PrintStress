@@ -18,6 +18,7 @@ Um zu sehen, wie alles funktioniert, klicken Sie auf **Beispiele**: Das Programm
 - **Das Gewicht, bei dem das Teil bricht**, ist immer ein Bereich: Kunststoffe und Drucke unterscheiden sich.
 - **Der Sicherheitsfaktor** zeigt, wie viel mal fester das Teil ist als die eingegebene Last. Nehmen Sie mindestens 3.
 - **Die Bruchart** sagt, was zu ändern ist. Schichten lösen sich: Drehen Sie das Teil beim Drucken. Linien reißen: mehr Wände oder ein anderer Kunststoff.
+- **Knickt aus**: das Gewicht, bei dem ein hohes oder dünnes Teil unter Druck seitlich ausknickt. Geschieht das vor dem Bruch, richtet sich das Gesamtergebnis nach diesem Gewicht.
 - Die Farben auf dem Teil zeigen den Sicherheitsfaktor; Rot bricht zuerst.
 
 **genauer, aber langsamer** macht das Netz feiner.
@@ -47,3 +48,5 @@ Nach dem Eintragen erstellt **Ergebnis teilen** ein Archiv mit Bericht und Fotos
 ## Was nicht berücksichtigt wird
 
 Dauerlast, Ermüdung, Stöße, Sonnenlicht und Druckfehler. Schrauben, Kleber und die Gewichte selbst werden nicht auf Festigkeit geprüft.
+
+Bei hohen Teilen unter Druck bleiben das Beulen dünner Wände und die Höhe des Gewichts selbst unberücksichtigt. Verbundene Teile werden einzeln auf Knicken geprüft, daher knickt eine Säule oder ein Turm aus mehreren Teilen bei einem kleineren Gewicht aus als angezeigt.

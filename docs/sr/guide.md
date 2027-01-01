@@ -18,6 +18,7 @@ Da vidite kako sve radi, pritisnite **Primeri**: program će otvoriti gotov deo,
 - **Težina pri kojoj se deo lomi** uvek je data kao raspon: plastike i štampe se razlikuju.
 - **Rezerva čvrstoće** pokazuje koliko puta je deo jači od zadatog opterećenja. Uzmite najmanje 3.
 - **Način loma** govori šta da promenite. Slojevi se razdvajaju: okrenite deo pri štampi. Linije se kidaju: dodajte zidove ili uzmite drugu plastiku.
+- **Izviće se u stranu**: težina pri kojoj visok ili tanak deo pod pritiskom gubi stabilnost. Ako se to desi pre loma, ukupan odgovor je dat prema toj težini.
 - Boje na delu pokazuju rezervu čvrstoće; crveno se lomi prvo.
 
 **tačnije, ali sporije** čini mrežu sitnijom.
@@ -47,3 +48,5 @@ Posle zapisivanja dugme **Podeli rezultat** pravi arhivu sa izveštajem i fotogr
 ## Šta se ne uzima u obzir
 
 Dugotrajno opterećenje, zamor, udari, sunce i greške štampe. Čvrstoća zavrtnjeva, lepka i samih tegova se ne proverava.
+
+Kod visokih delova pod pritiskom ne uzimaju se u obzir gužvanje tankih zidova i visina samog tega. Spojeni delovi se proveravaju na izvijanje pojedinačno, pa će se stub ili toranj od više delova izviti pri manjoj težini nego što je prikazano.

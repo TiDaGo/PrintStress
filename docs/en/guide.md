@@ -18,6 +18,7 @@ To see how it all works, press **Examples**: the program opens a finished part, 
 - **The weight at which it will break** is always a range: plastics and prints differ.
 - **Safety factor** shows how many times stronger the part is than the load you set. Take at least 3.
 - **How it breaks** tells what to change. Layers come apart: turn the part when printing. Lines tear: add walls or take another plastic.
+- **Bends aside**: the weight at which a tall or thin part under compression buckles. If that comes before the break, the overall answer is given by this weight.
 - The colours on the part show the safety factor; red breaks first.
 
 **more accurate but slower** makes the grid finer.
@@ -47,3 +48,5 @@ After recording, **Share the result** makes an archive with a report and photos 
 ## What is not taken into account
 
 Long-term load, fatigue, impact, sunlight, and defects of the print. Screws, glue and the weights themselves are not checked for strength.
+
+For tall parts under compression, the wrinkling of thin walls and the height of the weight itself are not counted. Joined parts are checked for buckling one by one, so a column or tower made of several parts will bend aside at a smaller weight than shown.
